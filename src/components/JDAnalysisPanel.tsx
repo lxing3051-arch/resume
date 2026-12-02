@@ -264,7 +264,7 @@ export function JDAnalysisPanel({
     })
     try {
       await navigator.clipboard.writeText(text)
-      setMessage('已复制原始 JD：粘贴到“简历 skill”即可进行匹配并生成简历')
+      setMessage('已复制简历生成 Prompt 和完整 JD，请粘贴到存有默认母版的 ChatGPT 项目')
     } catch {
       setMessage('复制失败，请检查浏览器剪贴板权限')
     }
@@ -292,7 +292,7 @@ export function JDAnalysisPanel({
             disabled={!jdRaw.trim()}
             onClick={() => void handleCopyResumePrompt()}
           >
-            复制 JD 到简历 skill
+            复制简历生成 Prompt
           </button>
         </div>
       </div>
